@@ -1,0 +1,11 @@
+﻿First Name,Last Name,Email,Phone,Service Interest,Budget Range,Preferred Date,City,Lead Score,Lifecycle Stage,Deal Stage
+Aarav,Sharma,aarav.sharma@example.com,9000000001,Hair spa,"Above ₹5,000",Within 7 days,Tinsukia,45,Lead,Qualified
+Riya,Das,riya.das@example.com,9000000002,Hair colour,"₹2,000–₹5,000",Within 7 days,Tinsukia,25,Lead,Contacted
+Meera,Borah,meera.borah@example.com,9000000003,Skin care,"Above ₹5,000",Later,Tinsukia,30,Lead,Qualified
+Kabir,Dutta,kabir.dutta@example.com,9000000004,Haircut,"Under ₹2,000",Within 7 days,Tinsukia,25,Lead,Contacted
+Ananya,Gogoi,ananya.gogoi@example.com,9000000005,Makeup,"Above ₹5,000",Within 7 days,Dibrugarh,45,Lead,Appointment Booked
+Ishita,Saikia,ishita.saikia@example.com,9000000006,Hair spa,Not sure,Exploring,Tinsukia,10,Lead,New Lead
+Dev,Agarwal,dev.agarwal@example.com,9000000007,Hair colour,"Above ₹5,000",Later,Tinsukia,30,Lead,Qualified
+Pooja,Nath,pooja.nath@example.com,9000000008,Skin care,"₹2,000–₹5,000",Within 7 days,Nearby,25,Lead,Contacted
+Nikhil,Roy,nikhil.roy@example.com,9000000009,Haircut,"Under ₹2,000",Later,Tinsukia,10,Lead,New Lead
+Sana,Ali,sana.ali@example.com,9000000010,Makeup,"Above ₹5,000",Within 7 days,Tinsukia,45,Lead,Appointment Booked
